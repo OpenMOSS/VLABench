@@ -49,9 +49,15 @@ class SelectPaintingConfigManager(PressButtonConfigManager):
             style_config = self.get_style_config(style)
             button_config["subentities"] = [style_config]
             if style == target_style:
-                self.get_condition_config(button_config["name"])
+                self.get_condition_config(button_config["name"], style_config["name"])
         self.get_instruction(target_style)
         return self.config
+
+    def get_condition_config(self, target_button, target_painting, **kwargs):
+        self.target_button = target_button
+        self.config["task"]["conditions"] = dict(
+            is_grasped=dict(entities=[target_painting], robot="franka")
+        )
         
     def get_style_config(self, style):
         style_painting_config = dict(
@@ -183,13 +189,28 @@ class SelectPaintingTask(PressButtonTask):
     
     def build_from_config(self, eval=False, **kwargs):
         super().build_from_config(eval, **kwargs)
-        for key, entity in self.entities.items():
-            if key not in ["table", "button0", "button1", "button2", "target_box"]:
-                entity.detach()
-                self._arena.attach(entity)
+        if "is_grasped" not in self.config["task"]["conditions"]:
+            for key, entity in self.entities.items():
+                if key not in ["table", "button0", "button1", "button2", "target_box"]:
+                    entity.detach()
+                    self._arena.attach(entity)
     
     def reset_camera_views(self, index=1): # default index=1
         return super().reset_camera_views(index)
+
+    def get_expert_skill_sequence(self, physics):
+        if "is_grasped" not in self.config["task"]["conditions"]:
+            return super().get_expert_skill_sequence(physics)
+        target = self.config["task"]["conditions"]["is_grasped"]["entities"][0]
+        # Movable paintings can settle below the planner's default 0.8 m cutoff.
+        return [partial(SkillLib.pick, target_entity_name=target,
+                        motion_planning_kwargs={"z_threshold": 0.75})]
+
+    def get_intention_score(self, physics, threshold=0.2, discrete=True):
+        if "is_grasped" not in self.config["task"]["conditions"]:
+            return super().get_intention_score(physics, threshold, discrete)
+        target = self.config["task"]["conditions"]["is_grasped"]["entities"][0]
+        return self.get_intention_score_to_entity(physics, target, threshold, discrete)
     
 @register.add_task("put_box_on_painting")
 class PutBoxOnPaintingTask(SelectPaintingTask):

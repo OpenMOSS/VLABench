@@ -49,16 +49,19 @@ class SelectMahjongConfigManager(BenchTaskConfigManager):
         instruction = [f"Pick up the mahjong of {value} {type}"]
         self.config["task"]["instructions"] = instruction
     
-    def get_condition_config(self, target_entity, target_container, **kwargs):
+    def get_condition_config(self, target_entity, target_container, place=False, **kwargs):
         value, type = target_entity[0], target_entity[1]
-        condition_config = dict(
-            contain=dict(
-                entities=[f"{value}_{type}"],
-                container=target_container
+        target_name = f"{value}_{type}"
+        if place:
+            condition_config = dict(
+                contain=dict(entities=[target_name], container=target_container)
             )
-        )
+        else:
+            condition_config = dict(
+                is_grasped=dict(entities=[target_name], robot="franka")
+            )
         self.config["task"]["conditions"] = condition_config
-        self.target_entity = f"{target_entity[0]}_{target_entity[1]}"
+        self.target_entity = target_name
         
 @register.add_config_manager("select_mahjong_spatial")
 class SelectMahjongSpatialConfigManager(SelectMahjongConfigManager):
@@ -83,7 +86,7 @@ class SelectMahjongSpatialConfigManager(SelectMahjongConfigManager):
             self.config["task"]["components"].append(mahjong_config)
     
     def get_condition_config(self, target_container, **kwargs):
-        return super().get_condition_config(self.target_entity, target_container)
+        return super().get_condition_config(self.target_entity, target_container, place=True)
 
     def get_instruction(self, target_container, **kwargs):
         instruction = [f"Put the {self.order+1}th mahjong from left to right on the {target_container}"]
@@ -135,7 +138,7 @@ class SelectUniqueTypeMahjongConfigManager(SelectMahjongConfigManager):
             self.config["task"]["components"].append(mahjong_config)
     
     def get_condition_config(self, target_container, **kwargs):
-        return super().get_condition_config(self.target_entity, target_container)
+        return super().get_condition_config(self.target_entity, target_container, place=True)
 
     def get_instruction(self, target_container, **kwargs):
         instruction = [f"Put the unique type mahjong on the {target_container}"]
@@ -147,10 +150,12 @@ class SelectMahjongTask(PrimitiveTask):
         super().__init__(task_name, robot=robot, **kwargs)
     
     def get_expert_skill_sequence(self, physics):
+        target = self.target_entity[0] if isinstance(self.target_entity, list) else self.target_entity
         skill_sequence = [
-            partial(SkillLib.pick, target_entity_name=self.target_entity, prior_eulers=[[-np.pi, 0, np.pi]]),
-            partial(SkillLib.place, target_container_name=self.target_container), 
+            partial(SkillLib.pick, target_entity_name=target, prior_eulers=[[-np.pi, 0, np.pi]]),
         ]
+        if "contain" in self.config["task"]["conditions"]:
+            skill_sequence.append(partial(SkillLib.place, target_container_name=self.target_container))
         return skill_sequence
 
 @register.add_task("select_mahjong_spatial")
