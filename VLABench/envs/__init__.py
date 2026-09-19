@@ -1,5 +1,6 @@
 import os
 import json
+import numpy as np
 from VLABench.utils.register import register
 from VLABench.envs.dm_env import LM4ManipDMEnv
 from VLABench.configs import name2config
@@ -19,6 +20,7 @@ def load_env(task,
              reset_wait_step=10, 
              episode_config=None, 
              random_init=False,
+             random_state=None,
              **kwargs):
     """
     load environment with given config
@@ -30,6 +32,10 @@ def load_env(task,
         reset_wait_step: int, number of steps to wait after reset, using for initialize the scene with no collision
         episode_config: dict, deterministic config for a specific episode, used for evaluation or trajetcory replay.
         random_init: bool, if true, the env will take random layout/texture in each reset. Set this value 'False' when eval or replay.
+        random_state: int or numpy RandomState passed to dm_control composer for episode initialization.
+            This does not seed global Python or NumPy randomness used by task configuration and
+            some reset-time layout/texture choices. Seed those separately before construction
+            and before each reset when reproducing randomized episodes.
     """
     # load config
     task_series = find_key_by_value(name2config, task)
@@ -50,6 +56,9 @@ def load_env(task,
         # forbid random initialization if given episode config
         random_init = False 
     task = register.load_task(task)(task, robot, episode_config=episode_config, random_init=random_init, **kwargs)
-    env = LM4ManipDMEnv(task=task, time_limit=time_limit, reset_wait_step=reset_wait_step)
+    if isinstance(random_state, (int, np.integer)):
+        random_state = np.random.RandomState(int(random_state))
+    env = LM4ManipDMEnv(task=task, time_limit=time_limit, reset_wait_step=reset_wait_step,
+                       random_state=random_state)
     env.reset()
     return env
