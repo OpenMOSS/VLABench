@@ -146,8 +146,11 @@
                     "Grasp the form of art that is crafted through woodblock printing techniques, often focusing on theatrical scenes and artfully depicted folklore with vibrant compositions."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "ukiyo-e_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -302,8 +305,11 @@
                     "Choose the painting that might include melting clocks, disjointed figures, or surreal landscapes that bend the rules of nature."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -458,8 +464,11 @@
                     "Select the painting that showcases Japanese woodblock print style, often portraying scenes from urban life or landscapes, with a clear and bold outline."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "ukiyo-e_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -614,8 +623,11 @@
                     "Pick the painting that dramatically portrays emotions and a glorification of the past, distancing itself from the orderly and calm rationality."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -770,8 +782,11 @@
                     "Please select the painting that utilizes abstract forms and vibrant colors to create enigmatic and mystic scenes reflective of the artist's imagination."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -926,8 +941,11 @@
                     "Grasp the canvas that uses vivid contrast and dramatic, sometimes dark themes to evoke an emotional response from the viewer."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1082,8 +1100,11 @@
                     "Pick the painting that appears more interested in depicting an ethereal and otherworldly perspective, detached from everyday reality."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1238,8 +1259,11 @@
                     "Locate the depiction that embraces the grandeur of nature and the human spirit, often featuring sweeping landscapes or heroic human figures."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1394,8 +1418,11 @@
                     "Pick the piece of art that employs techniques such as dislocation and transformation of ordinary objects into something mystifying and thought-provoking."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1550,8 +1577,11 @@
                     "Please select the painting that portrays everyday life with meticulous attention to detail and a focus on ordinary subjects."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1706,8 +1736,11 @@
                     "Please select the painting that often depicts real-life scenes with greater realism and focuses on impressive details that inspire awe."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "baroque_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1862,8 +1895,11 @@
                     "Please select the painting that represents a break from conventional representation, with abstract forms and elements of surprise."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2018,8 +2054,11 @@
                     "Please grasp the artwork that showcases extreme simplicity in both form and content, often employing a limited color scheme and basic shapes."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2174,8 +2213,11 @@
                     "Engage with the art that portrays life with stark realism and an objective view, avoiding idealization or romantic stylization."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2330,8 +2372,11 @@
                     "Identify the artwork that showcases an extreme economy of means and predominantly monochromatic palette."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2486,8 +2531,11 @@
                     "Select the painting that moves beyond impressionism by portraying thicker layers of paint and distinct brush strokes."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2642,8 +2690,11 @@
                     "Locate the painting that displays a festive and light-hearted depiction of contemporary life with an emphasis on fluidity and scenes of romance."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2798,8 +2849,11 @@
                     "Please select the painting that exhibits vibrant, unnatural colors and bold, distinct brush strokes, diverging from traditional perspectives and forms."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2954,8 +3008,11 @@
                     "Please select the painting that showcases a moment of intense emotion and dynamic compositions, often filled with spiraling figures and detailed ornamentation."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "baroque_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3110,8 +3167,11 @@
                     "Select the artwork that mostly portrays festive and gallant scenes filled with jovial characters, intricately dressed in flowing gowns, surrounded by lush, verdant landscapes."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3266,8 +3326,11 @@
                     "Identify the artwork that uses dreamlike imagery and mythical elements to convey deeper meanings beyond the visible natural world."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3422,8 +3485,11 @@
                     "Identify the artwork that emphasizes the concept of less is more, featuring sparse composition and a monochromatic color palette."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3578,8 +3644,11 @@
                     "Choose the painting that is marked by a focus on naturalism, portraying subjects as they appear in everyday life without alteration or interpretation."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3734,8 +3803,11 @@
                     "Please select the painting that uses bold, vivid colors and exaggerated forms to convey emotion, going beyond the naturalistic depictions of its predecessors."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3890,8 +3962,11 @@
                     "Identify the artwork that often portrays abstract and subtle meanings through symbolic figures and metaphors, distinct from straightforward portrayals."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4046,8 +4121,11 @@
                     "Locate the painting that expresses the workings of the subconscious mind, often employing unexpected combinations and non sequitur visual elements."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4202,8 +4280,11 @@
                     "Engage with the artwork that portrays scenes from everyday life with an emphasis on the mundane and unidealized."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4358,8 +4439,11 @@
                     "Select the painting that is known for its extreme sparsity and focus on the concept of less is more."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4514,8 +4598,11 @@
                     "Please select the painting that reflects the reality of the human soul through symbolic figures and mystical themes rather than the physical world."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4670,8 +4757,11 @@
                     "Please select the painting that showcases an emphasis on the sublime, often through depicting wild landscapes and moody environments that stir strong emotions."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4826,8 +4916,11 @@
                     "Please select the painting that reflects a deep appreciation for the untamed beauty of the natural world, often depicting rugged landscapes."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4982,8 +5075,11 @@
                     "Pick the painting that stands out with its mystic or nightmarish motifs which are used to suggest a broader set of emotions and ideas."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5138,8 +5234,11 @@
                     "Please select the painting that explores abstract concepts and universal truths through symbolic and often dream-like imagery."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5294,8 +5393,11 @@
                     "Please select the painting that looks like a festive celebration of the pleasures of life, with intricate details and a focus on luxurious scenery."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5450,8 +5552,11 @@
                     "Please select the painting that advocates for personalized, distinctive depiction and emotional expression in art."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5606,8 +5711,11 @@
                     "Pick the painting that portrays a stark, almost empty aesthetic, to convey its message through reduced content."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5762,8 +5870,11 @@
                     "Please select the painting known for its intimate scale and the lightness of its brushwork, which capture the frivolous joy of the upper classes during the Rococo period."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5918,8 +6029,11 @@
                     "Please choose the artwork that focuses on bare essentials, embodying geometric shapes and limited color palettes."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6074,8 +6188,11 @@
                     "Identify the painting that explores the creative potential of the unconscious mind through bizarre landscapes and disjointed figures."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6230,8 +6347,11 @@
                     "Find the painting that avoids human depiction in light of landscapes and seascapes using hues emblematic of Japanese seasons and locales, identifiable by distinct aesthetics grounded in nature."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "ukiyo-e_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6386,8 +6506,11 @@
                     "Please identify the painting that embraces the idea of using mythological and dream imagery for an allegorical purpose."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6542,8 +6665,11 @@
                     "Please select the painting characterized by a free-flowing and fluid design with themes centered around romance and the beauty of nature."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6698,8 +6824,11 @@
                     "Pick the piece that is known for its picturesque landscapes and intense emotions, setting itself apart from portrayals of ordinary or conceptual artifacts."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6854,8 +6983,11 @@
                     "Please select the painting that embraces ornate and decorative elements, showcasing lightness, elegance, and an exuberant use of curves."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7010,8 +7142,11 @@
                     "Locate the painting that uses bold, flat forms and intense color schemes to express emotions rather than depict the world realistically."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7166,8 +7301,11 @@
                     "Please select the painting that often features dark, mystical elements, reflecting the artist\u2019s inner feelings or ideas rather than external reality."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7322,8 +7460,11 @@
                     "Pick the painting that avoids idealization and instead presents a true-to-life image often focusing on working-class themes."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7478,8 +7619,11 @@
                     "Identify the work of art that extends Impressionism while rejecting its limitations: they used vivid colors, thick application of paint, and real-life subject matter, but were more inclined to emphasize geometric forms and to distort form for expressive effect."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7634,8 +7778,11 @@
                     "Please select the painting that stands out by its use of vivid and often morbid symbolism to explore themes of spirituality and the human experience."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7790,8 +7937,11 @@
                     "Please select the painting that defies conventional logic, featuring elements of surprise and unexpected associations that challenge viewers\u2019 preconditioned perceptions of reality."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [

@@ -146,8 +146,11 @@
                     "Please select the painting of style academicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "academicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -302,8 +305,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -458,8 +464,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -614,8 +623,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -770,8 +782,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -926,8 +941,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1082,8 +1100,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1238,8 +1259,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1394,8 +1418,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1550,8 +1577,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1706,8 +1736,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1862,8 +1895,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2018,8 +2054,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2174,8 +2213,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2330,8 +2372,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2486,8 +2531,11 @@
                     "Please select the painting of style academicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "academicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2642,8 +2690,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2798,8 +2849,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2954,8 +3008,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3110,8 +3167,11 @@
                     "Please select the painting of style academicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "academicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3266,8 +3326,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3422,8 +3485,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3578,8 +3644,11 @@
                     "Please select the painting of style impressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3734,8 +3803,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3890,8 +3962,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4046,8 +4121,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4202,8 +4280,11 @@
                     "Please select the painting of style impressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4358,8 +4439,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4514,8 +4598,11 @@
                     "Please select the painting of style impressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4670,8 +4757,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4826,8 +4916,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4982,8 +5075,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5138,8 +5234,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5294,8 +5393,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5450,8 +5552,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5606,8 +5711,11 @@
                     "Please select the painting of style art nouveau."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "art nouveau_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5762,8 +5870,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5918,8 +6029,11 @@
                     "Please select the painting of style impressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6074,8 +6188,11 @@
                     "Please select the painting of style impressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6230,8 +6347,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6386,8 +6506,11 @@
                     "Please select the painting of style cubism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "cubism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6542,8 +6665,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6698,8 +6824,11 @@
                     "Please select the painting of style impressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6854,8 +6983,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7010,8 +7142,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7166,8 +7301,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7322,8 +7460,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7478,8 +7619,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7634,8 +7778,11 @@
                     "Please select the painting of style neoclassicism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "neoclassicism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7790,8 +7937,11 @@
                     "Please select the painting of style expressionism."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "expressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -30060,11 +30210,11 @@
                     "Pick up the mahjong of 5 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -30241,11 +30391,11 @@
                     "Pick up the mahjong of 2 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -30422,11 +30572,11 @@
                     "Pick up the mahjong of 8 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -30621,11 +30771,11 @@
                     "Pick up the mahjong of 2 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -30820,11 +30970,11 @@
                     "Pick up the mahjong of 2 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -31019,11 +31169,11 @@
                     "Pick up the mahjong of 5 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -31200,11 +31350,11 @@
                     "Pick up the mahjong of 4 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "4_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -31399,11 +31549,11 @@
                     "Pick up the mahjong of 4 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "4_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -31580,11 +31730,11 @@
                     "Pick up the mahjong of 4 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "4_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -31779,11 +31929,11 @@
                     "Pick up the mahjong of 7 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -31960,11 +32110,11 @@
                     "Pick up the mahjong of 2 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -32159,11 +32309,11 @@
                     "Pick up the mahjong of 5 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -32358,11 +32508,11 @@
                     "Pick up the mahjong of 3 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -32557,11 +32707,11 @@
                     "Pick up the mahjong of 7 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -32756,11 +32906,11 @@
                     "Pick up the mahjong of 4 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "4_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -32937,11 +33087,11 @@
                     "Pick up the mahjong of 1 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -33136,11 +33286,11 @@
                     "Pick up the mahjong of 7 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -33317,11 +33467,11 @@
                     "Pick up the mahjong of 1 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -33516,11 +33666,11 @@
                     "Pick up the mahjong of 2 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -33715,11 +33865,11 @@
                     "Pick up the mahjong of 1 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -33896,11 +34046,11 @@
                     "Pick up the mahjong of 3 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -34095,11 +34245,11 @@
                     "Pick up the mahjong of 8 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -34276,11 +34426,11 @@
                     "Pick up the mahjong of 3 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -34475,11 +34625,11 @@
                     "Pick up the mahjong of 9 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -34674,11 +34824,11 @@
                     "Pick up the mahjong of 1 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -34855,11 +35005,11 @@
                     "Pick up the mahjong of 9 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -35054,11 +35204,11 @@
                     "Pick up the mahjong of 2 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -35253,11 +35403,11 @@
                     "Pick up the mahjong of 8 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -35434,11 +35584,11 @@
                     "Pick up the mahjong of 1 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -35615,11 +35765,11 @@
                     "Pick up the mahjong of 3 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -35796,11 +35946,11 @@
                     "Pick up the mahjong of 9 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -35995,11 +36145,11 @@
                     "Pick up the mahjong of 3 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -36176,11 +36326,11 @@
                     "Pick up the mahjong of 5 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -36375,11 +36525,11 @@
                     "Pick up the mahjong of 7 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -36574,11 +36724,11 @@
                     "Pick up the mahjong of 9 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -36755,11 +36905,11 @@
                     "Pick up the mahjong of 5 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -36936,11 +37086,11 @@
                     "Pick up the mahjong of 9 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37117,11 +37267,11 @@
                     "Pick up the mahjong of 6 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "6_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37298,11 +37448,11 @@
                     "Pick up the mahjong of 1 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37497,11 +37647,11 @@
                     "Pick up the mahjong of 7 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37696,11 +37846,11 @@
                     "Pick up the mahjong of 9 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37877,11 +38027,11 @@
                     "Pick up the mahjong of 3 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38076,11 +38226,11 @@
                     "Pick up the mahjong of 3 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38257,11 +38407,11 @@
                     "Pick up the mahjong of 1 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38438,11 +38588,11 @@
                     "Pick up the mahjong of 9 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38637,11 +38787,11 @@
                     "Pick up the mahjong of 6 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "6_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38818,11 +38968,11 @@
                     "Pick up the mahjong of 1 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38999,11 +39149,11 @@
                     "Pick up the mahjong of 3 pin"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39180,11 +39330,11 @@
                     "Pick up the mahjong of 5 man"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39361,11 +39511,11 @@
                     "Pick up the mahjong of 4 sou"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "4_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [

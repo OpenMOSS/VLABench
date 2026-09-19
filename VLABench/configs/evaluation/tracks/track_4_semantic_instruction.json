@@ -146,8 +146,11 @@
                     "My friend, a devoted collector of Japanese art, is celebrating his birthday next week. I would like to surprise him with a distinctive Ukiyo-e style painting."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "ukiyo-e_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -302,8 +305,11 @@
                     "My daughter is currently studying Surrealism in her art class. To inspire her, could you find a painting from the Surrealism era for her to analyze?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -458,8 +464,11 @@
                     "I\u2019m redecorating the lobby of our boutique hotel to reflect an Asian theme. A Ukiyo-e painting depicting scenes from Japan would complement the aesthetic perfectly. Please fetch the Ukiyo-e painting for this purpose."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "ukiyo-e_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -614,8 +623,11 @@
                     "The local library is hosting a literary evening themed around the Romantic poets. To create the right atmosphere, could you locate a Romanticism-style painting to display at the event?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -770,8 +782,11 @@
                     "We are hosting a team-building event focused on creative thinking. Can you select a Surrealism-style painting to discuss and analyze during the event?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -926,8 +941,11 @@
                     "For our upcoming dinner party, we're adopting a Romanticism theme based on the passionate and dramatic flair of the era. Could you select a Romanticism-style painting to enhance the atmosphere in the dining hall?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1082,8 +1100,11 @@
                     "I am writing an article on the use of allegory and myth in late 19th-century art. Please pick a painting from the Symbolism genre to analyze."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1238,8 +1259,11 @@
                     "Our interior design client, Ms. Adler, desires a passionate and dramatic atmosphere for her new boutique. Could you locate a Romanticism-style painting that captures vibrant emotional scenes?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1394,8 +1418,11 @@
                     "My brother, an aspiring filmmaker, is looking for inspiration for his next surreal movie. He asked me if I could find him a Surrealism painting to hang in his studio."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1550,8 +1577,11 @@
                     "My friend Sarah is redecorating her apartment and is intrigued by the depth and details in Realism art. She has requested a Realism-style painting to become the centerpiece of her living room."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1706,8 +1736,11 @@
                     "My history professor specializes in the Baroque period and has an impressive collection of books and artifacts. Could you find a Baroque painting to add to his collection as a surprise for his upcoming birthday?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "baroque_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -1862,8 +1895,11 @@
                     "I am redecorating my office to inspire creativity. I think a painting from the Surrealism movement would be the perfect addition. Can you pick out the Surrealism painting for me?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2018,8 +2054,11 @@
                     "Sarah appreciates the simplicity and elegance of minimalistic designs in her apartment. For her birthday, I'd like to surprise her with a Minimalism-style painting that would complement her decor."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2174,8 +2213,11 @@
                     "The local community center is hosting a \u2018Journey through Art\u2019 event that explores different styles through the ages. They've requested a realism painting to help illustrate the Realism era during their exhibition."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2330,8 +2372,11 @@
                     "The new boutique hotel is opening next month and the owner wants to decorate with Minimalism-style paintings to match the modern decor. Please select one for the main lobby."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2486,8 +2531,11 @@
                     "During the fundraiser at the art gallery, we need to showcase diverse art styles. Could you please select a Post-Impressionism painting for our special exhibit on modern artistic evolution?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2642,8 +2690,11 @@
                     "Our local museum is hosting a \"Journey through Art Styles\" exhibition next month. They specifically need a Rococo-style painting for the 18th-century section. Could you please select the Rococo painting for this event?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2798,8 +2849,11 @@
                     "We are redesigning our living room to reflect art styles through the ages. Could you locate a Post-Impressionism painting to be the centerpiece of our new decor?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -2954,8 +3008,11 @@
                     "I run a boutique hotel and am currently redesigning one of the suites to have an \"Art through the Ages\" theme. Can you select a Baroque painting to represent the opulence and drama of the 17th century within this suite?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "baroque_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3110,8 +3167,11 @@
                     "The local art school is conducting a class on Rococo art next week and requires an authentic piece as a study model. Please select a Rococo-style painting for their educational use."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3266,8 +3326,11 @@
                     "The local art museum is hosting a night dedicated to Symbolist art next week. As part of the event, they need to display a Symbolism-style painting. Can you select one for the showcase?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3422,8 +3485,11 @@
                     "We are redecorating our living room to embrace a minimalist aesthetic. I need you to select a Minimalism-style painting to complete the look."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3578,8 +3644,11 @@
                     "A local art gallery is organizing an exhibition focused on Realism art. The curator asked for assistance in selecting a Realism painting from the storeroom for the upcoming display."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3734,8 +3803,11 @@
                     "The local caf\u00e9 is hosting a \u201cNight of the Arts\u201d and wants to display various art styles. The owner personally loves the Post-Impressionism period, so he requested a painting from that era."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -3890,8 +3962,11 @@
                     "My sister enjoys exploring the symbolic meanings behind dreams. For her birthday, could you choose a Symbolism-style painting that explores dreamlike scenarios?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4046,8 +4121,11 @@
                     "My friend Sarah, who is a psychologist, believes that Surrealism artworks can stimulate creativity in her therapy sessions. Could you select a surrealism-style painting for her office?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4202,8 +4280,11 @@
                     "Professor Smith is lecturing on Realism in art history next week and needs visual aids. Could you select a Realism-style painting for her presentation?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4358,8 +4439,11 @@
                     "My yoga studio is looking to adopt a minimalist design to promote a peaceful and clear mind environment. Please select a Minimalism-style painting that complements this atmosphere."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4514,8 +4598,11 @@
                     "Sarah is redecorating her meditation room to enhance mindfulness and spirituality. Could you select a Symbolism-style painting that fits this serene theme?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4670,8 +4757,11 @@
                     "Mrs. Thompson is redecorating her living room in a vintage style, inspired by the Romantic era. Please select a Romanticism-style painting to complement her new decor."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4826,8 +4916,11 @@
                     "Interior Designer Jane is on the lookout for a Romanticism-style painting. She's designing a room that centers around classical themes with a focus on emotion and individualism typical of the Romantic era. Please locate a suitable painting for her project."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -4982,8 +5075,11 @@
                     "My daughter is an aspiring artist who loves the mystical elements of Symbolism. I\u2019d like to surprise her with a Symbolism painting for her studio."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5138,8 +5234,11 @@
                     "My literature professor loves to analyze symbols and their deeper meanings. Can you find a Symbolism painting that we can use for our next class discussion?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5294,8 +5393,11 @@
                     "My sister Jane is getting married next month, and she has always adored the delicate and ornate styles of Rococo art. To surprise her, could you select a Rococo painting for her new living room?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5450,8 +5552,11 @@
                     "Our local community center is organizing an exhibition on the cultural movements of Europe. They have specifically requested a Romanticism-style painting to feature in their gallery showcasing artistic expressions of emotion and nature."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5606,8 +5711,11 @@
                     "Julia's spa lounge is all about calmness and simplicity, which she believes enhances the serene environment. Can you choose a Minimalism painting that aligns with this vision?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5762,8 +5870,11 @@
                     "Mrs. Thompson is redecorating her boutique hotel in a lavish 18th-century style. She has requested a Rococo painting to be the centerpiece in the main lobby."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -5918,8 +6029,11 @@
                     "As a yoga instructor, I am redesigning the studio to reflect tranquility and simplicity. Please choose a Minimalism-style painting that will help create a peaceful atmosphere for meditation."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "minimalism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6074,8 +6188,11 @@
                     "I'm organizing an exhibit on the influence of Surrealism in modern art. Can you grab a Surrealism-style painting to include in the display?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6230,8 +6347,11 @@
                     "My friend is an avid collector of Japanese art and her birthday is coming up. I want to surprise her with an Ukiyo-e painting."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "ukiyo-e_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6386,8 +6506,11 @@
                     "Our local museum is curating an exhibit on the spiritual and the fantastical in art. Please select a Symbolism-style painting that we could loan for the exhibit."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6542,8 +6665,11 @@
                     "I am hosting a themed event that celebrates the extravagance of the Rococo era. Please find a Rococo painting to help set the scene and impress our guests."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6698,8 +6824,11 @@
                     "We are hosting a thematic dinner party next week, inspired by the Romantic era. I need a Romanticism-style painting to set the mood and serve as a conversation starter among guests."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "romanticism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -6854,8 +6983,11 @@
                     "As an art education teacher, I am preparing a lesson on the evolution of European art styles. Please fetch a Rococo-style painting for the class discussion tomorrow."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "rococo_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7010,8 +7142,11 @@
                     "The local community center is hosting an art history exhibition focusing on the evolution of painting styles. For the Post-Impressionism section, could you help choose a Post-Impressionism-style painting?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button2"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7166,8 +7301,11 @@
                     "I\u2019m an author writing a book on the influence of Symbolism in modern art. Could you fetch a Symbolism painting for my study and inspiration?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button0"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7322,8 +7460,11 @@
                     "Mr. Johnson, a famous historical novelist, prefers Realism paintings in his workspace to inspire authentic settings in his writings. Could the robotic arm fetch one for his new office?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "realism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7478,8 +7619,11 @@
                     "My sister has recently taken up an interest in art history and is particularly fascinated by Post-Impressionism. For her upcoming birthday, I want to surprise her with a Post-Impressionism-style painting."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "post-impressionism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7634,8 +7778,11 @@
                     "Auctioneer Smith needs a Symbolism painting to feature in next week\u2019s art auction. Please select one that will attract the bidders' attention."
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "symbolism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -7790,8 +7937,11 @@
                     "My friend Jack, a psychoanalyst, often incorporates discussions of dreams in his sessions. He believes Surrealism art inspires deeper thought. Can you help me find a Surrealism painting to gift him for his new office?"
                 ],
                 "conditions": {
-                    "press_button": {
-                        "target_button": "button1"
+                    "is_grasped": {
+                        "entities": [
+                            "surrealism_painting"
+                        ],
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -36820,11 +36970,11 @@
                     " As we play mahjong, I realize I'm short of a 6_sou tile to complete my sequence. Can you assist by picking it up?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "6_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37019,11 +37169,11 @@
                     " We are in the middle of a friendly game and I need the 1-pin tile to make a 'Chow'. Can you pass it to me from the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37200,11 +37350,11 @@
                     " I'm practicing my mahjong strategy and need to simulate a winning move with the 1_pin tile. Pick it up from the table for me, please."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37381,11 +37531,11 @@
                     " As we're setting up for our weekly mahjong game, I realized I'm missing the 6_sou tile for my sequence. Could you grab it from the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "6_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37580,11 +37730,11 @@
                     " We're about to start a new mahjong game and I noticed the 1_pin is still mixed with the cleared tiles. Please retrieve it for the new game setup."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37779,11 +37929,11 @@
                     " I'm organizing the mahjong tiles in a specific pattern and the 1_pin is the missing piece I need to finish the design. Could you find it on the table for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -37960,11 +38110,11 @@
                     " My opponent just discarded a 5_man, and it\u2019s exactly what I need for my next move. Could you grab it from the tabletop?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38159,11 +38309,11 @@
                     " I\u2019m teaching my friends how to play mahjong, and I\u2019d like to show them a specific move using the 7_man tile. Please find it on the tabletop and hand it to me."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38340,11 +38490,11 @@
                     " Our mahjong game is almost set but it seems we're short of one 8_sou tile. Could you please grab it for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38539,11 +38689,11 @@
                     " We're organizing the mahjong club sets, and it seems we're one 9_man short. Could you locate it on the table and hand it over?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38720,11 +38870,11 @@
                     " It's game night and we're one 9-pin short of a full Mahjong set. Could you help find it on the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -38901,11 +39051,11 @@
                     " During our family mahjong session, I noticed we're short of an 8_sou tile to continue our current game. Please help me find it on the table."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39082,11 +39232,11 @@
                     " I'm organizing our mahjong tiles and realized the 5_man is out of sequence. Could you rearrange it correctly on the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39263,11 +39413,11 @@
                     " I'm teaching my friend how to play mahjong and we need the 2_sou tile to demonstrate a sequence. Could you please pick it up for us?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39444,11 +39594,11 @@
                     " We seem to have mixed up the tiles. Please find and select the 3_pin tile from the tabletop to organize them correctly."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39625,11 +39775,11 @@
                     " Oh no, the 3_pin tile is buried under a few others on the table. Please pick it up gently without disturbing the rest of the game setup."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -39824,11 +39974,11 @@
                     " I'm trying to sort the mahjong tiles by numbers and suits, and I can't find the 1_man. Can you find it on the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -40005,11 +40155,11 @@
                     " I see the 5-pin peeking out from between the other tiles. Can you grasp it gently to avoid disrupting the game setup?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -40204,11 +40354,11 @@
                     " During our family game night, it looks like the 3_pin tile is needed to complete a winning sequence. Can you pick it up for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -40403,11 +40553,11 @@
                     " I'm organizing my mahjong set and I realized the 5_man tile is out of place. Can you please pick it up and help me sort it correctly on the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -40584,11 +40734,11 @@
                     " It's game night and I need the 5_man tile to make a 'Full Flush' hand. Can you pick it up for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -40783,11 +40933,11 @@
                     " During our mahjong game cleanup, we noticed a 9-pin tile hadn't been returned to the box. Could you help collect it from the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -40964,11 +41114,11 @@
                     " We're one player short for a perfect game of Mahjong. Can you locate and select the 9_man tile to complete our set on the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -41145,11 +41295,11 @@
                     " I'm just one 2_sou away from completing a 'Pure Straight' hand. Could you carefully pick it up for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -41326,11 +41476,11 @@
                     " While tidying up the mahjong set, I noticed we're missing a 2_sou tile. Could you help me fetch it?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "2_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -41507,11 +41657,11 @@
                     " In preparation for tonight\u2019s mahjong game, I need to ensure we have a complete set. Please locate the 4_sou from the tiles spread on the table."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "4_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -41688,11 +41838,11 @@
                     " The mahjong game can't start without the 3_pin. Please find it on the table and place it in the playing area."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -41869,11 +42019,11 @@
                     " During our mahjong tutorial, I want to show a beginner how to use the 9-man effectively. Please pick it up from the tabletop."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -42068,11 +42218,11 @@
                     " During our regular family game night, we\u2019ve lost the 9_pin tile on the table. Can you locate and hand it over to me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -42249,11 +42399,11 @@
                     " As we set up for our traditional mahjong game, I noticed the 3_man tile is out of place. Please move it to its appropriate spot on the table."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -42430,11 +42580,11 @@
                     " My grandmother loves starting her mahjong game with the 1_man tile. Please grab it for her from the table to make her smile."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -42611,11 +42761,11 @@
                     " The mahjong game is about to start, and I can't seem to find the 5_man tile. Can you assist in locating and handing it to me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -42810,11 +42960,11 @@
                     " We're one tile short of starting our game, the 8_sou is nowhere to be found! Please scan the tabletop and grab the 8_sou tile."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -43009,11 +43159,11 @@
                     " It seems that I am one 9-pin short of finishing a 'Nine Gates' hand in Mahjong. Could you pick it up for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -43190,11 +43340,11 @@
                     " As we were setting up the mahjong game, I noticed the 5_pin tile is out of place. Could you help me arrange it back with the other pin tiles?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -43371,11 +43521,11 @@
                     " In the middle of our family mahjong game, I realized the 8-sou tile is the winning piece I need! Please grab it from the table for me."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "8_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -43570,11 +43720,11 @@
                     " It's family game night and we're playing mahjong, but we're missing the 1_pin tile from the set on the table. Could you please locate and retrieve it for me?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -43769,11 +43919,11 @@
                     " During our mahjong setup, I noticed the 5_man tile was left behind. Could you pick it up for us?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -43950,11 +44100,11 @@
                     " Our family tradition is to complete a special mahjong hand during gatherings. Today, I need the 7_pin from the table to achieve that."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -44149,11 +44299,11 @@
                     " Our mahjong set seems to be mixed up with another set, and I need to sort out the original tiles. Please help me find the 9-pin tile."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -44330,11 +44480,11 @@
                     " We seem to have misplaced one tile from our mahjong set, it's the 3-man. Can you locate it on the table and retrieve it for us?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -44529,11 +44679,11 @@
                     " During our weekly family mahjong night, I realized we're missing the 7-pin tile from the table to complete the game set. Could you help retrieve it?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "7_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -44710,11 +44860,11 @@
                     " We are setting up for our Mahjong tournament, and I just realized we are missing the 3_man tile on the table. Please place it with the rest of the set."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -44891,11 +45041,11 @@
                     " We are teaching the newbies how to play Mahjong, and I need the 6_sou tile to demonstrate a critical move. Can you help me pick it up?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "6_sou"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -45090,11 +45240,11 @@
                     " In the midst of our mahjong tutorial session, we require the 3-man tile to demonstrate a sequential set. Could you retrieve it from the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -45289,11 +45439,11 @@
                     " I'm teaching my friend how to play mahjong, and we need a 1_pin to demonstrate a winning move. Please grab that tile for us."
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -45470,11 +45620,11 @@
                     " I'm so close to declaring 'All Pungs' and just need the 3-pin tile. Please locate and hand it over to keep the game going!"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "3_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -45669,11 +45819,11 @@
                     " Grandma joked that whoever fetches the 5-man tile from the table will be the winner of our next game. Can you prove her right by picking it up?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "5_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -45850,11 +46000,11 @@
                     " I'm one tile short of a pure suit hand in Mahjong, and the missing piece is the 1_man. Could you pass it to me, please?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "1_man"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
@@ -46049,11 +46199,11 @@
                     " My Mahjong hand is almost perfect, I just need the 9_pin tile for a complete set! Can you help me find it on the table?"
                 ],
                 "conditions": {
-                    "contain": {
+                    "is_grasped": {
                         "entities": [
                             "9_pin"
                         ],
-                        "container": "placemat"
+                        "robot": "franka"
                     }
                 },
                 "target_entity": [
