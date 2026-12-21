@@ -1,5 +1,4 @@
 import argparse
-import json
 import os
 from VLABench.evaluation.evaluator import VLMEvaluator
 from VLABench.evaluation.model.vlm import *
@@ -38,18 +37,7 @@ def main():
             save_path=os.path.join(os.getenv("VLABENCH_ROOT"), "../logs/vlm"),
         )
         
-        vlm = initialize_model(args.vlm_name) 
-        
-        if args.task_list_json is not None:
-            try:
-                pwd = os.getcwd()
-                task_list_path = os.path.join(pwd, "../../configs/benchmark/taskList", args.task_list_json)
-                with open(task_list_path, 'r') as f:
-                    task_list = json.load(f)
-            except:
-                task_list = None
-        else:
-            task_list = []
+        vlm = initialize_model(args.vlm_name)
 
         evaluator.evaluate(
             vlm,
@@ -58,10 +46,12 @@ def main():
             with_CoT=args.with_cot,
             eval_dim=eval_dim,
         )
-        result=evaluator.get_final_score_dict(args.vlm_name)
-        os.makedirs(os.path.join(args.save_dir, args.vlm_name), exist_ok=True)
-        with open(os.path.join(args.save_dir, args.vlm_name, f"{eval_dim}_result.json"), "w") as f:
-            json.dump(result, f, indent=4)
+        evaluator.get_final_score_dict(
+            vlm.name,
+            few_shot_num=args.few_shot_num,
+            with_CoT=args.with_cot,
+            eval_dim=eval_dim,
+        )
 
 if __name__ == "__main__":
     main()
