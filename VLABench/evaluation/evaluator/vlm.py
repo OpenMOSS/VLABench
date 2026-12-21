@@ -82,7 +82,7 @@ class VLMEvaluator(Evaluator):
 
         return prepared_input
     
-    def get_result_save_path(self, vlm_name, few_shot_num, with_CoT, eval_dim):
+    def get_result_save_path(self, vlm_name, few_shot_num, with_CoT, eval_dim="default"):
         model_result_save_path = os.path.join(self.save_path, vlm_name, self.language)
         if not with_CoT:
             model_result_save_path = os.path.join(model_result_save_path, str(few_shot_num) + "_shot", eval_dim)
@@ -230,8 +230,9 @@ class VLMEvaluator(Evaluator):
             json.dump(model_output, f, ensure_ascii=False, indent=4)
         print(Fore.YELLOW + Style.BRIGHT + "working end at " + time.strftime("%Y-%m-%d %H:%M:%S", time.localtime()))
 
-    def get_final_score_dict(self, vlm_name, few_shot_num=0, with_CoT=False):
-        output_file = os.path.join(self.get_result_save_path(vlm_name, few_shot_num, with_CoT), "output.json")
+    def get_final_score_dict(self, vlm_name, few_shot_num=0, with_CoT=False, eval_dim="default"):
+        result_path = self.get_result_save_path(vlm_name, few_shot_num, with_CoT, eval_dim)
+        output_file = os.path.join(result_path, "output.json")
         if not os.path.exists(output_file):
             print(Fore.RED + Style.BRIGHT + "output file not exist for model: ", vlm_name, " few_shot_num: ", few_shot_num, " with_CoT: ", with_CoT)
             return None
@@ -273,7 +274,7 @@ class VLMEvaluator(Evaluator):
                         "total_score": 0
                     }
                 
-        final_score_dict_save_path = os.path.join(self.get_result_save_path(vlm_name, few_shot_num, with_CoT), "final_score.json")
+        final_score_dict_save_path = os.path.join(result_path, "final_score.json")
         with open(final_score_dict_save_path, 'w', encoding="utf-8") as f:
             json.dump(final_score_dict, f, ensure_ascii=False, indent=4)
         return final_score_dict
@@ -325,4 +326,3 @@ class VLMEvaluator(Evaluator):
             json.dump(six_dim_result, f, ensure_ascii=False, indent=4)
         return six_dim_result
                     
-
