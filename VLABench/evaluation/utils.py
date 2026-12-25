@@ -313,7 +313,7 @@ def get_final_score(standard_skill_sequence, model_skill_sequence, dependency):
        dependency: str - The type of dependency relation.
     
      Returns:
-       dict - A dictionary containing the skill match score and the percentage of correct entity/container recognition.
+       dict - The four component scores and their weighted total.
     """
 
     skill_entity_scores = calculate_skill_and_entity_scores(standard_skill_sequence, model_skill_sequence)
@@ -328,12 +328,10 @@ def get_final_score(standard_skill_sequence, model_skill_sequence, dependency):
         "skill_with_entity_match_score": 0.1,
         "exact_match_score": 0.1
     }
-    total_score = sum(score_weight[key] * value for key, value in skill_entity_scores.items())
-    
-    return {
-        "skill_match_score": skill_entity_scores["skill_match_score"],
-        "entity_match_score": skill_entity_scores["entity_match_score"],
-        "skill_with_entity_match_score": skill_with_entity_scores["skill_with_entity_match_score"],
-        "exact_match_score": exact_match_score,
-        "total_score": total_score
+    scores = {
+        **skill_entity_scores,
+        **skill_with_entity_scores,
+        "exact_match_score": exact_match_score
     }
+    scores["total_score"] = sum(weight * scores[key] for key, weight in score_weight.items())
+    return scores
