@@ -145,6 +145,18 @@ def visualize_graph(G, title="Dependency Graph"):
     plt.axis('off')
     plt.show()
 
+def _target_key(value):
+    """Match integer IDs with their decimal spelling, preserving text and None."""
+    if type(value) is float and value.is_integer():
+        value = int(value)  # Preserve numeric equality between, e.g., 6 and 6.0.
+    return str(value) if type(value) is int else value
+
+
+def _node_key(node):
+    return (node.get("subtask"), _target_key(node.get("target_entity")),
+            _target_key(node.get("target_container")))
+
+
 def exact_match_percentage(graph1, graph2):
     """
     Compute the exact match percentage of graph2 relative to graph1, where the match requires the pattern, target_entity, target_container
@@ -183,17 +195,10 @@ def exact_match_percentage(graph1, graph2):
         nodes_layer2 = [node for node, lvl in layers2.items() if lvl == layer]
         
         for node1 in nodes_layer1:
-            pattern1 = graph1.nodes[node1].get("subtask")
-            target_entity1 = graph1.nodes[node1].get("target_entity")
-            target_container1 = graph1.nodes[node1].get("target_container")
-
+            reference = _node_key(graph1.nodes[node1])
             match_found = False
             for node2 in nodes_layer2:
-                pattern2 = graph2.nodes[node2].get("subtask")
-                target_entity2 = graph2.nodes[node2].get("target_entity")
-                target_container2 = graph2.nodes[node2].get("target_container")
-
-                if pattern1 == pattern2 and target_entity1 == target_entity2 and target_container1 == target_container2:
+                if reference == _node_key(graph2.nodes[node2]):
 
                     predecessors1 = set(graph1.predecessors(node1))
                     predecessors2 = set(graph2.predecessors(node2))
@@ -201,9 +206,7 @@ def exact_match_percentage(graph1, graph2):
                     if len(predecessors1) == len(predecessors2):
                         matched_predecessors = all(
                             any(
-                                graph2.nodes[p2].get("subtask") == graph1.nodes[p1].get("subtask") and
-                                graph2.nodes[p2].get("target_entity") == graph1.nodes[p1].get("target_entity") and
-                                graph2.nodes[p2].get("target_container") == graph1.nodes[p1].get("target_container")
+                                _node_key(graph2.nodes[p2]) == _node_key(graph1.nodes[p1])
                                 for p2 in predecessors2
                             )
                             for p1 in predecessors1
@@ -244,20 +247,15 @@ def calculate_skill_and_entity_scores(sequence1, sequence2):
     skills1 = [skill["name"] for skill in sequence1]
     skills2 = [skill["name"] for skill in sequence2]
 
-    entities1 = []
-    entities2 = []
+    def targets(sequence):
+        for skill in sequence:
+            for field in ("target_entity_name", "target_container_name"):
+                value = skill["params"].get(field)
+                if value is not None:
+                    yield field, _target_key(value)
 
-    for skill in sequence1:
-        if skill["params"].get("target_entity_name") is not None:
-            entities1.append(("target_entity", skill["params"].get("target_entity_name")))
-        if skill["params"].get("target_container_name") is not None:
-            entities1.append(("target_container", skill["params"].get("target_container_name")))
-    
-    for skill in sequence2:
-        if skill["params"].get("target_entity_name") is not None:
-            entities2.append(("target_entity", skill["params"].get("target_entity_name")))
-        if skill["params"].get("target_container_name") is not None:
-            entities2.append(("target_container", skill["params"].get("target_container_name")))
+    entities1 = list(targets(sequence1))
+    entities2 = list(targets(sequence2))
 
     skills1_counter = Counter(skills1)
     skills2_counter = Counter(skills2)
@@ -289,8 +287,13 @@ def calculate_skill_with_entity_scores(sequence1, sequence2):
      Returns:
        dict - A dictionary containing the percentage of correct skill and entity/container recognition.
     """
-    skill_with_entity1 = [(skill["name"], skill["params"].get("target_entity_name"), skill["params"].get("target_container_name")) for skill in sequence1]
-    skill_with_entity2 = [(skill["name"], skill["params"].get("target_entity_name"), skill["params"].get("target_container_name")) for skill in sequence2]
+    def skill_key(skill):
+        params = skill["params"]
+        return (skill["name"], _target_key(params.get("target_entity_name")),
+                _target_key(params.get("target_container_name")))
+
+    skill_with_entity1 = [skill_key(skill) for skill in sequence1]
+    skill_with_entity2 = [skill_key(skill) for skill in sequence2]
 
     skill_with_entity1_counter = Counter(skill_with_entity1)
     skill_with_entity2_counter = Counter(skill_with_entity2)
